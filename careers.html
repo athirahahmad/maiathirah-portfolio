@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Exploration | Maiathirah's Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <style>
+        /* =====================================
+           CAREER EXPLORATION PAGE
+        ===================================== */
+
+        .career-hero {
+            position: relative;
+            min-height: 0;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                radial-gradient(
+                    circle at 85% 50%,
+                    rgba(129, 114, 255, 0.16),
+                    transparent 35%
+                ),
+                linear-gradient(135deg, #090c1b, #10112a 55%, #0a1424);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .career-hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 38px;
+            padding-bottom: 30px;
+        }
+
+        .career-hero h1 {
+            max-width: 850px;
+            margin: 9px 0 12px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+            line-height: 1.15;
+        }
+
+        .career-hero-description {
+            max-width: 680px;
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+
+        /* BOTTOM LABEL ROW — matches the About page hero */
+        .career-hero .hero-bottom-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            position: static;
+            margin-top: 22px;
+            padding: 13px 0 0;
+            border-top: 1px solid rgba(155, 180, 220, 0.16);
+            color: #8995b2;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 1.8px;
+            line-height: 1.6;
+        }
+
+        .career-hero .hero-bottom-meta span:last-child {
+            color: #8995b2;
+            text-align: right;
+        }
+
+        .career-content {
+            padding: 85px 0 110px;
+        }
+
+        /* CENTRED CAREER OVERVIEW */
+        .career-intro {
+            max-width: 850px;
+            margin: 0 auto 65px;
+            text-align: center;
+        }
+
+        .career-intro .section-eyebrow {
+            display: block;
+            text-align: center;
+        }
+
+        .career-intro p {
+            max-width: 850px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.9;
+            text-align: center;
+        }
+
+        /* CAREER NAVIGATION */
+
+        .career-shortcuts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 85px;
+        }
+
+        .career-shortcut {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+            transition: 0.3s ease;
+        }
+
+        .career-shortcut:hover {
+            transform: translateY(-5px);
+            border-color: var(--cyan);
+        }
+
+        .shortcut-number {
+            color: var(--cyan);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .career-shortcut span:last-child {
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        /* CAREER SECTIONS */
+
+        .career-detail {
+            scroll-margin-top: 110px;
+            margin-bottom: 85px;
+        }
+
+        .career-detail:last-of-type {
+            margin-bottom: 0;
+        }
+
+        .career-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+
+        .career-icon {
+            flex-shrink: 0;
+            width: 65px;
+            height: 65px;
+            display: grid;
+            place-items: center;
+            border-radius: 14px;
+            border: 1px solid rgba(0, 220, 255, 0.25);
+            background: rgba(0, 220, 255, 0.07);
+            color: var(--cyan);
+            font-size: 1.7rem;
+        }
+
+        .career-number {
+            display: block;
+            color: var(--purple-light);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .career-top h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1.35rem, 3vw, 2rem);
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .career-category {
+            color: var(--cyan);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .career-overview {
+            padding: 27px 30px;
+            margin-bottom: 22px;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(21, 26, 48, 0.95),
+                    rgba(12, 15, 31, 0.95)
+                );
+        }
+
+        .career-overview h3,
+        .career-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            font-size: 0.98rem;
+            margin-bottom: 13px;
+        }
+
+        .career-overview h3 i,
+        .career-card h3 i {
+            color: var(--cyan);
+        }
+
+        .career-overview p,
+        .career-card p {
+            color: var(--muted);
+            font-size: 0.86rem;
+            line-height: 1.85;
+        }
+
+        /* INFORMATION GRID */
+
+        .career-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .career-card {
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            background: rgba(16, 20, 38, 0.85);
+            transition: border-color 0.3s ease,
+                        transform 0.3s ease;
+        }
+
+        .career-card:hover {
+            border-color: rgba(0, 220, 255, 0.35);
+            transform: translateY(-3px);
+        }
+
+        .career-card ul {
+            padding-left: 19px;
+            color: var(--muted);
+            font-size: 0.84rem;
+            line-height: 1.85;
+        }
+
+        .career-card li {
+            padding-left: 3px;
+            margin-bottom: 5px;
+        }
+
+        .career-card li::marker {
+            color: var(--cyan);
+        }
+
+        .career-card-wide {
+            grid-column: 1 / -1;
+        }
+
+        .qualification-group + .qualification-group {
+            margin-top: 18px;
+        }
+
+        .qualification-group h4 {
+            color: var(--purple-light);
+            font-size: 0.82rem;
+            margin-bottom: 8px;
+        }
+
+        /* CAREER PROGRESSION */
+
+        .progression {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 18px 0;
+        }
+
+        .progression-step {
+            padding: 10px 14px;
+            border: 1px solid rgba(129, 114, 255, 0.25);
+            border-radius: 7px;
+            background: rgba(129, 114, 255, 0.07);
+            color: var(--white);
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .progression-arrow {
+            color: var(--cyan);
+            font-size: 0.8rem;
+        }
+
+        /* CAREER EVIDENCE */
+
+        .career-evidence {
+            margin-top: 20px;
+            padding: 17px 19px;
+            border-left: 3px solid var(--cyan);
+            border-radius: 0 8px 8px 0;
+            background: rgba(0, 220, 255, 0.045);
+        }
+
+        .career-evidence p {
+            font-size: 0.81rem;
+        }
+
+        .career-evidence a {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--cyan);
+            font-size: 0.77rem;
+            font-weight: 700;
+        }
+
+        .career-evidence a:hover {
+            color: var(--purple-light);
+        }
+
+        /* CONCLUSION */
+
+        .career-conclusion {
+            position: relative;
+            margin-top: 30px;
+            padding: 40px;
+            border: 1px solid rgba(129, 114, 255, 0.3);
+            border-radius: 16px;
+            background:
+                radial-gradient(
+                    circle at 95% 50%,
+                    rgba(0, 220, 255, 0.1),
+                    transparent 35%
+                ),
+                linear-gradient(135deg, #151632, #101426);
+        }
+
+        .career-conclusion h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.35rem;
+            margin-bottom: 15px;
+        }
+
+        .career-conclusion p {
+            max-width: 850px;
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.9;
+        }
+
+        .career-next {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 22px;
+            color: var(--cyan);
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .career-next:hover {
+            gap: 18px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+            .career-shortcuts {
+                grid-template-columns: 1fr;
+            }
+
+            .career-info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .career-card-wide {
+                grid-column: auto;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .career-hero {
+                min-height: 0;
+            }
+
+            .career-hero-content {
+                padding-top: 30px;
+                padding-bottom: 24px;
+            }
+
+            .career-hero h1 {
+                font-size: clamp(2rem, 9vw, 2.8rem);
+            }
+
+            .career-hero .hero-bottom-meta {
+                margin-top: 18px;
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 7px;
+            }
+
+            .career-hero .hero-bottom-meta span:last-child {
+                text-align: left;
+            }
+
+            .career-hero .hero-bottom-meta {
+                margin-top: 25px;
+                padding-top: 15px;
+                font-size: 0.58rem;
+                letter-spacing: 1.2px;
+            }
+
+            .career-content {
+                padding: 65px 0 80px;
+            }
+
+            .career-top {
+                gap: 15px;
+            }
+
+            .career-icon {
+                width: 48px;
+                height: 48px;
+                font-size: 1.2rem;
+            }
+
+            .career-overview,
+            .career-card {
+                padding: 21px;
+            }
+
+            .career-conclusion {
+                padding: 27px;
+            }
+
+            .progression {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .progression-arrow {
+                transform: rotate(90deg);
+                margin-left: 15px;
+            }
+
+            .progression-step {
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+    </style>
+</head>
+
+<body class="career-page">
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="portfolio-brand">
+                Maiathirah's Portfolio
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="careers.html">Career Paths</a></li>
+                    <li><a href="my-career.html">My Career</a></li>
+                    <li><a href="future.html">Future</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="development-plan.html">My Plan</a></li>
+                    <li><a href="reflection.html">Reflection</a></li>
+                    <li><a href="evidence.html">Evidence</a></li>
+
+                </ul>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="career-hero">
+
+        <div class="container career-hero-content">
+
+            <span class="section-eyebrow">
+                SECTION B / CAREER EXPLORATION
+            </span>
+
+            <h1>
+                Exploring <span class="gradient-text">Career Paths.</span>
+            </h1>
+
+            <p class="career-hero-description">
+                Exploring different career opportunities in cybersecurity
+                and understanding the knowledge, skills, and qualifications
+                needed to build a career in the field.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CAREER CONTENT -->
+    <main class="career-content">
+
+        <div class="container">
+
+            <!-- INTRODUCTION -->
+            <div class="career-intro reveal">
+
+                <span class="section-eyebrow">
+                    CAREER OVERVIEW
+                </span>
+
+                <p>
+                    As a Computer Network Security student, I am interested
+                    in exploring different career opportunities in cybersecurity.
+                    The three careers I have selected are Cybersecurity Governance,
+                    Risk and Compliance (GRC) Analyst, Penetration Tester, and
+                    Network Security Engineer. Although these careers have
+                    different responsibilities, they all contribute to protecting
+                    computer systems, networks, and information.
+                </p>
+
+            </div>
+
+
+            <!-- CAREER SHORTCUTS -->
+            <div class="career-shortcuts reveal">
+
+                <a href="#grc" class="career-shortcut">
+                    <span class="shortcut-number">01</span>
+                    <span>Cybersecurity GRC Analyst</span>
+                </a>
+
+                <a href="#pentester" class="career-shortcut">
+                    <span class="shortcut-number">02</span>
+                    <span>Penetration Tester</span>
+                </a>
+
+                <a href="#network-engineer" class="career-shortcut">
+                    <span class="shortcut-number">03</span>
+                    <span>Network Security Engineer</span>
+                </a>
+
+            </div>
+
+
+            <!-- =================================
+                 B.1 GRC ANALYST
+            ================================== -->
+
+            <section class="career-detail reveal" id="grc">
+
+                <div class="career-top">
+
+                    <div class="career-icon">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+
+                    <div>
+
+                        <span class="career-number">CAREER PATHWAY 01</span>
+
+                        <h2>
+                            Cybersecurity GRC Analyst
+                        </h2>
+
+                        <span class="career-category">
+                            Governance, Risk and Compliance
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OVERVIEW -->
+                <div class="career-overview">
+
+                    <h3>
+                        <i class="fa-solid fa-circle-info"></i>
+                        Career Overview
+                    </h3>
+
+                    <p>
+                        A Cybersecurity GRC Analyst helps organisations identify
+                        and manage cybersecurity risks, review security controls,
+                        and ensure that security practices follow relevant
+                        policies, standards, and regulations. The role focuses
+                        on risk assessment, security governance, and compliance
+                        activities. The NIST Cybersecurity Framework (CSF) 2.0
+                        provides guidance for organisations to understand,
+                        assess, and manage cybersecurity risks (Pascoe et al.,
+                        2024).
+                    </p>
+
+                </div>
+
+
+                <div class="career-info-grid">
+
+                    <!-- RESPONSIBILITIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-list-check"></i>
+                            Main Responsibilities
+                        </h3>
+
+                        <ul>
+                            <li>Identify and assess cybersecurity risks affecting an organisation's systems and information.</li>
+                            <li>Review security policies and procedures.</li>
+                            <li>Assist with security audits and compliance assessments.</li>
+                            <li>Evaluate security controls and identify areas for improvement.</li>
+                            <li>Maintain risk records and prepare assessment reports.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- TECHNICAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-laptop-code"></i>
+                            Technical Skills
+                        </h3>
+
+                        <ul>
+                            <li>Cybersecurity risk assessment and management.</li>
+                            <li>Knowledge of NIST CSF and ISO/IEC 27001.</li>
+                            <li>Information Security Management Systems (ISMS).</li>
+                            <li>Security control assessment and IT auditing.</li>
+                            <li>Basic network security knowledge.</li>
+                            <li>Risk documentation and compliance reporting.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- PERSONAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-user-check"></i>
+                            Personal and Professional Skills
+                        </h3>
+
+                        <ul>
+                            <li>Analytical and critical thinking.</li>
+                            <li>Communication and report-writing skills.</li>
+                            <li>Attention to detail.</li>
+                            <li>Problem-solving.</li>
+                            <li>Teamwork.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- QUALIFICATIONS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Qualifications and Certifications
+                        </h3>
+
+                        <div class="qualification-group">
+
+                            <h4>Academic Qualification</h4>
+
+                            <ul>
+                                <li>Bachelor's degree in Computer Science, Cybersecurity, Information Technology, or a related field.</li>
+                            </ul>
+
+                        </div>
+
+                        <div class="qualification-group">
+
+                            <h4>Professional Certifications</h4>
+
+                            <ul>
+                                <li>ISC2 Certified in Cybersecurity (CC).</li>
+                                <li>CompTIA Security+.</li>
+                                <li>ISO/IEC 27001 Foundation.</li>
+                                <li>CRISC for further career development.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INDUSTRIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-building"></i>
+                            Possible Industries
+                        </h3>
+
+                        <ul>
+                            <li>Banking and financial services.</li>
+                            <li>Government agencies.</li>
+                            <li>Healthcare.</li>
+                            <li>Telecommunications.</li>
+                            <li>Technology companies.</li>
+                            <li>Cybersecurity consulting firms.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- CAREER PROGRESSION -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-chart-line"></i>
+                            Career Progression
+                        </h3>
+
+                        <div class="progression">
+
+                            <span class="progression-step">Junior GRC Analyst</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">GRC Analyst</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Senior GRC Analyst</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">GRC Manager</span>
+
+                        </div>
+
+                        <p>
+                            Fresh graduates may begin as Junior GRC Analysts,
+                            IT Risk Associates, or Cybersecurity Risk Associates.
+                            With experience, they can progress into senior
+                            positions involving risk management, security
+                            governance, and compliance management.
+                        </p>
+
+                        <div class="career-evidence">
+
+                            <p>
+                                <strong>Industry Example:</strong>
+                                PwC Malaysia has advertised an Associate –
+                                Digital Trust and Cybersecurity position
+                                involving cybersecurity risk management,
+                                security control assessments, and compliance
+                                reviews.
+                            </p>
+
+                            <a
+                                href="https://my.linkedin.com/jobs/view/associate-digital-trust-and-cybersecurity-at-pwc-4435959580"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                View Job Advertisement
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 B.2 PENETRATION TESTER
+            ================================== -->
+
+            <section class="career-detail reveal" id="pentester">
+
+                <div class="career-top">
+
+                    <div class="career-icon">
+                        <i class="fa-solid fa-bug"></i>
+                    </div>
+
+                    <div>
+
+                        <span class="career-number">CAREER PATHWAY 02</span>
+
+                        <h2>Penetration Tester</h2>
+
+                        <span class="career-category">
+                            Offensive Security / Ethical Hacking
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OVERVIEW -->
+                <div class="career-overview">
+
+                    <h3>
+                        <i class="fa-solid fa-circle-info"></i>
+                        Career Overview
+                    </h3>
+
+                    <p>
+                        A Penetration Tester evaluates the security of computer
+                        systems, networks, and applications through authorised
+                        security testing. The main objective is to identify
+                        vulnerabilities that attackers could exploit and
+                        recommend improvements to strengthen security.
+                        This involves planning tests, assessing weaknesses,
+                        and reporting findings (CompTIA, n.d.).
+                    </p>
+
+                </div>
+
+
+                <div class="career-info-grid">
+
+                    <!-- RESPONSIBILITIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-list-check"></i>
+                            Main Responsibilities
+                        </h3>
+
+                        <ul>
+                            <li>Conduct authorised security testing on networks, systems, and applications.</li>
+                            <li>Identify vulnerabilities and assess their potential impact.</li>
+                            <li>Use security tools to examine system and network security.</li>
+                            <li>Prepare reports explaining identified security weaknesses.</li>
+                            <li>Recommend improvements and perform authorised retesting.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- TECHNICAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-terminal"></i>
+                            Technical Skills
+                        </h3>
+
+                        <ul>
+                            <li>Computer networking and TCP/IP.</li>
+                            <li>Linux operating systems.</li>
+                            <li>Python scripting.</li>
+                            <li>Vulnerability assessment.</li>
+                            <li>Web application security.</li>
+                            <li>Tools such as Nmap, Wireshark, and Burp Suite.</li>
+                            <li>Penetration testing techniques.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- PERSONAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-user-check"></i>
+                            Personal and Professional Skills
+                        </h3>
+
+                        <ul>
+                            <li>Critical thinking.</li>
+                            <li>Problem-solving.</li>
+                            <li>Attention to detail.</li>
+                            <li>Persistence.</li>
+                            <li>Communication skills.</li>
+                            <li>Professional ethics.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- QUALIFICATIONS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Qualifications and Certifications
+                        </h3>
+
+                        <div class="qualification-group">
+
+                            <h4>Academic Qualification</h4>
+
+                            <ul>
+                                <li>Bachelor's degree in Computer Science, Cybersecurity, Information Technology, or a related field.</li>
+                            </ul>
+
+                        </div>
+
+                        <div class="qualification-group">
+
+                            <h4>Professional Certifications</h4>
+
+                            <ul>
+                                <li>CompTIA Security+.</li>
+                                <li>CompTIA PenTest+.</li>
+                                <li>Certified Ethical Hacker (CEH).</li>
+                                <li>OSCP for further professional development.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INDUSTRIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-building"></i>
+                            Possible Industries
+                        </h3>
+
+                        <ul>
+                            <li>Cybersecurity consulting firms.</li>
+                            <li>Banking and financial services.</li>
+                            <li>Government agencies.</li>
+                            <li>Technology companies.</li>
+                            <li>Managed security service providers.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- CAREER PROGRESSION -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-chart-line"></i>
+                            Career Progression
+                        </h3>
+
+                        <div class="progression">
+
+                            <span class="progression-step">Junior Penetration Tester</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Penetration Tester</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Senior Penetration Tester</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Red Team Specialist</span>
+
+                        </div>
+
+                        <p>
+                            Fresh graduates may begin in junior security testing
+                            or vulnerability assessment positions. With experience,
+                            they can specialise in network penetration testing,
+                            web application security, or red team operations.
+                        </p>
+
+                        <div class="career-evidence">
+
+                            <p>
+                                <strong>Industry Example:</strong>
+                                An Agile Defense advertisement for a Senior
+                                Penetration Tester highlights the importance
+                                of technical testing skills, vulnerability
+                                assessment, and reporting.
+                            </p>
+
+                            <a
+                                href="https://jobs.lever.co/agile-defense/eb2e6945-e525-41b0-a9aa-91520b24a944"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                View Job Advertisement
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 B.3 NETWORK SECURITY ENGINEER
+            ================================== -->
+
+            <section class="career-detail reveal" id="network-engineer">
+
+                <div class="career-top">
+
+                    <div class="career-icon">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+
+                    <div>
+
+                        <span class="career-number">CAREER PATHWAY 03</span>
+
+                        <h2>Network Security Engineer</h2>
+
+                        <span class="career-category">
+                            Networking / Network Security
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OVERVIEW -->
+                <div class="career-overview">
+
+                    <h3>
+                        <i class="fa-solid fa-circle-info"></i>
+                        Career Overview
+                    </h3>
+
+                    <p>
+                        A Network Security Engineer focuses on protecting an
+                        organisation's computer networks from unauthorised access,
+                        cyber threats, and security vulnerabilities. The role
+                        involves configuring, monitoring, and maintaining network
+                        security systems to ensure that network infrastructure
+                        remains secure and operates properly.
+                    </p>
+
+                </div>
+
+
+                <div class="career-info-grid">
+
+                    <!-- RESPONSIBILITIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-list-check"></i>
+                            Main Responsibilities
+                        </h3>
+
+                        <ul>
+                            <li>Configure and maintain firewalls, VPNs, and other network security devices.</li>
+                            <li>Monitor network traffic to detect suspicious activities.</li>
+                            <li>Implement access controls and secure network configurations.</li>
+                            <li>Identify and address network security vulnerabilities.</li>
+                            <li>Troubleshoot network security problems.</li>
+                            <li>Assist with security incident investigations.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- TECHNICAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-network-wired"></i>
+                            Technical Skills
+                        </h3>
+
+                        <ul>
+                            <li>TCP/IP and network protocols.</li>
+                            <li>Routing and switching.</li>
+                            <li>Firewall and VPN configuration.</li>
+                            <li>Intrusion Detection and Prevention Systems (IDS/IPS).</li>
+                            <li>Network monitoring and traffic analysis.</li>
+                            <li>Wireshark.</li>
+                            <li>Linux and Windows administration.</li>
+                            <li>Network security architecture.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- PERSONAL SKILLS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-user-check"></i>
+                            Personal and Professional Skills
+                        </h3>
+
+                        <ul>
+                            <li>Analytical thinking.</li>
+                            <li>Troubleshooting and problem-solving.</li>
+                            <li>Teamwork.</li>
+                            <li>Communication skills.</li>
+                            <li>Attention to detail.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- QUALIFICATIONS -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Qualifications and Certifications
+                        </h3>
+
+                        <div class="qualification-group">
+
+                            <h4>Academic Qualification</h4>
+
+                            <ul>
+                                <li>Bachelor's degree in Computer Science, Computer Networking, Cybersecurity, Information Technology, or a related field.</li>
+                            </ul>
+
+                        </div>
+
+                        <div class="qualification-group">
+
+                            <h4>Professional Certifications</h4>
+
+                            <ul>
+                                <li>CompTIA Network+.</li>
+                                <li>Cisco Certified Network Associate (CCNA).</li>
+                                <li>CompTIA Security+.</li>
+                                <li>CCNP Security for further career development.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INDUSTRIES -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-building"></i>
+                            Possible Industries
+                        </h3>
+
+                        <ul>
+                            <li>Telecommunications.</li>
+                            <li>Banking and financial services.</li>
+                            <li>Government agencies.</li>
+                            <li>Healthcare.</li>
+                            <li>Technology companies.</li>
+                            <li>IT service providers.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- CAREER PROGRESSION -->
+                    <div class="career-card">
+
+                        <h3>
+                            <i class="fa-solid fa-chart-line"></i>
+                            Career Progression
+                        </h3>
+
+                        <div class="progression">
+
+                            <span class="progression-step">Junior Network Security Engineer</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Network Security Engineer</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Senior Network Security Engineer</span>
+                            <i class="fa-solid fa-arrow-right progression-arrow"></i>
+
+                            <span class="progression-step">Network Security Architect</span>
+
+                        </div>
+
+                        <p>
+                            Fresh graduates may begin in network support,
+                            junior networking, or network administration
+                            positions before progressing into network security
+                            roles. With experience, they can specialise in
+                            firewall administration, network security operations,
+                            or network security architecture.
+                        </p>
+
+                        <div class="career-evidence">
+
+                            <p>
+                                <strong>Industry Example:</strong>
+                                A Cisco job advertisement for a Network Support
+                                Engineer specialising in security and firewall
+                                technologies highlights the importance of
+                                networking knowledge, firewall configuration,
+                                troubleshooting, and communication skills.
+                            </p>
+
+                            <a
+                                href="https://jobs.cisco.com/jobsfr/ProjectDetail/Network-Support-Engineer-Security-Firewall/1427525"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                View Job Advertisement
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONCLUSION -->
+            <section class="career-conclusion reveal">
+
+                <span class="section-eyebrow">
+                    CAREER DIRECTION
+                </span>
+
+                <h2>My Preferred Career Path</h2>
+
+                <p>
+                    Through this exploration, I have gained a better understanding
+                    of the different career opportunities available in cybersecurity.
+                    Among the three pathways, I am particularly interested in
+                    becoming a Cybersecurity GRC Analyst because it matches my
+                    interest in security risk management, evaluating security
+                    controls, and helping organisations maintain effective
+                    cybersecurity practices. Therefore, I have selected this
+                    career for further exploration in the next section.
+                </p>
+
+                <a href="my-career.html" class="career-next">
+                    Explore My Selected Career
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="portfolio-brand">
+                Maiathirah's Portfolio
+            </a>
+
+            <p>
+                Computer Network Security Student
+                <br>
+                Universiti Sultan Zainal Abidin (UniSZA)
+            </p>
+
+            <span class="footer-copy">
+                &copy; <span data-current-year></span>
+                Maiathirah Adini. All Rights Reserved.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

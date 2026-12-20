@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Supporting evidence for Maiathirah Adibinti Ahmad Rashdan's cybersecurity e-portfolio.">
+    <meta name="author" content="Maiathirah Adibinti Ahmad Rashdan">
+    <title>Evidence | Maiathirah's Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* SECTION H HERO — SAME DESIGN AS REFLECTION */
+        .plan-hero {
+            position: relative;
+            overflow: hidden;
+            padding: 76px 0 54px;
+            border-bottom: 1px solid var(--border);
+            background:
+                radial-gradient(circle at 85% 45%, rgba(129,114,255,.17), transparent 32%),
+                radial-gradient(circle at 10% 90%, rgba(0,220,255,.07), transparent 28%),
+                linear-gradient(135deg, #090c1b, #10112a 55%, #0a1424);
+        }
+
+        .plan-hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .plan-hero h1 {
+            max-width: 850px;
+            margin: 12px 0 15px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2rem, 4.5vw, 3.45rem);
+            line-height: 1.2;
+        }
+
+        .plan-hero p {
+            max-width: 720px;
+            margin: 0;
+            color: var(--muted);
+            font-size: .96rem;
+            line-height: 1.85;
+        }
+
+        /* EVIDENCE CONTENT */
+        .evidence-content {
+            padding: 76px 0 100px;
+        }
+
+        .evidence-subsection {
+            margin-top: 72px;
+        }
+
+        .evidence-section-heading {
+            max-width: 760px;
+            margin-bottom: 25px;
+        }
+
+        .evidence-section-heading h2 {
+            margin: 10px 0 9px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1.45rem, 2.8vw, 2rem);
+            line-height: 1.4;
+        }
+
+        .evidence-section-heading p {
+            margin: 0;
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.8;
+        }
+
+        /* EVIDENCE CARDS */
+        .evidence-grid,
+        .certificate-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            align-items: stretch;
+        }
+
+        .evidence-card {
+            position: relative;
+            min-width: 0;
+            padding: 27px 29px;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: var(--surface);
+            box-shadow: 0 14px 40px rgba(0,0,0,.12);
+            transition: transform .25s ease, border-color .25s ease;
+        }
+
+        .evidence-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(0,220,255,.35);
+        }
+
+        .evidence-card-top {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 19px;
+        }
+
+        .evidence-icon {
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            width: 48px;
+            height: 48px;
+            border: 1px solid rgba(0,220,255,.28);
+            border-radius: 11px;
+            background: rgba(0,220,255,.08);
+            color: var(--cyan);
+            font-size: 1.1rem;
+        }
+
+        .evidence-number {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--purple-light);
+            font-family: 'Orbitron', sans-serif;
+            font-size: .62rem;
+            letter-spacing: 1.5px;
+        }
+
+        .evidence-card h3 {
+            margin: 0;
+            color: var(--white);
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .evidence-card > p,
+        .evidence-feature-copy > p {
+            margin: 0 0 15px;
+            color: var(--muted);
+            font-size: .86rem;
+            line-height: 1.85;
+        }
+
+        .evidence-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 19px;
+        }
+
+        .evidence-actions .btn {
+            min-height: 41px;
+            padding: 10px 14px;
+            font-size: .72rem;
+        }
+
+        /* FEATURED PROJECTS */
+        .evidence-feature {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 140px;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .evidence-feature-copy {
+            min-width: 0;
+        }
+
+        .evidence-feature-copy h3 {
+            margin: 0 0 12px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .evidence-mark {
+            display: grid;
+            place-items: center;
+            width: 130px;
+            height: 130px;
+            justify-self: center;
+            border: 1px solid rgba(0,220,255,.28);
+            border-radius: 14px;
+            background: rgba(0,220,255,.07);
+            color: var(--cyan);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.4rem;
+            font-weight: 800;
+        }
+
+        .evidence-mark.purple {
+            border-color: rgba(129,114,255,.3);
+            background: rgba(129,114,255,.08);
+            color: var(--purple-light);
+        }
+
+        .evidence-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 17px;
+        }
+
+        .evidence-tech span {
+            padding: 6px 10px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: rgba(0,220,255,.045);
+            color: var(--muted);
+            font-size: .68rem;
+            font-weight: 700;
+        }
+
+        .evidence-note {
+            margin-top: 12px !important;
+            color: var(--muted) !important;
+            font-size: .74rem !important;
+        }
+
+        /* LINKEDIN PROFILE — NO SCREENSHOT */
+        .linkedin-evidence-card {
+    width: 100%;
+    max-width: none;
+}
+
+        .linkedin-evidence-card .linkedin-description {
+            width: 100%;
+    max-width: none;
+    margin-bottom: 0;
+        }
+
+        /* CERTIFICATE LINKS */
+        .certificate-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 5px;
+            color: var(--cyan);
+            font-size: .82rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: gap .25s ease, color .25s ease;
+        }
+
+        .certificate-link:hover {
+            gap: 14px;
+            color: var(--purple-light);
+        }
+
+        @media (max-width: 850px) {
+            .evidence-grid,
+            .certificate-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .plan-hero {
+                padding: 55px 0 42px;
+            }
+
+            .evidence-content {
+                padding: 55px 0 75px;
+            }
+
+            .evidence-card {
+                padding: 23px;
+            }
+
+            .evidence-feature {
+                grid-template-columns: 1fr;
+            }
+
+            .evidence-mark {
+                display: none;
+            }
+
+            .evidence-subsection {
+                margin-top: 55px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .evidence-card,
+            .certificate-link {
+                transition: none;
+            }
+        }
+
+        /* GRC JOB ADVERTISEMENT SCREENSHOTS */
+        .job-ad-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            align-items: start;
+        }
+
+        .job-ad-card {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .job-ad-card h3 {
+            margin: 0;
+            color: var(--white);
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .job-ad-role {
+            margin: 8px 0 17px !important;
+            color: var(--muted) !important;
+            font-size: .86rem !important;
+            line-height: 1.7 !important;
+        }
+
+        .job-ad-screenshots {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: 100%;
+            margin: 0 0 17px;
+        }
+
+        .job-ad-screenshots figure {
+            margin: 0;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: rgba(0, 0, 0, .16);
+        }
+
+        .job-ad-screenshots img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .job-ad-screenshots figcaption {
+            padding: 9px 12px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: .7rem;
+            line-height: 1.5;
+        }
+
+        .job-ad-card .evidence-actions {
+            margin-top: auto;
+            padding-top: 4px;
+        }
+
+        @media (max-width: 850px) {
+            .job-ad-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body class="plan-page">
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="portfolio-brand">
+                Maiathirah's Portfolio
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="careers.html">Career Paths</a></li>
+                    <li><a href="my-career.html">My Career</a></li>
+                    <li><a href="future.html">Future</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="development-plan.html">My Plan</a></li>
+                    <li><a href="reflection.html">Reflection</a></li>
+                    <li>
+                        <a href="evidence.html" class="active" aria-current="page">
+                            Evidence
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SECTION H HERO -->
+        <!-- Uses the same plan-hero class as reflection.html -->
+        <section class="plan-hero">
+            <div class="container plan-hero-content">
+
+                <span class="section-eyebrow">
+                    SECTION H / EVIDENCE
+                </span>
+
+                <h1>
+                    My <span class="gradient-text">Evidence.</span>
+                </h1>
+
+                <p>
+                    Selected projects, practical experience and certificates
+                    that support my learning and development in computing
+                    and cybersecurity.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="evidence-content">
+            <div class="container">
+
+                <!-- 01: LINKEDIN PROFILE -->
+                <div class="evidence-subsection" style="margin-top:0;">
+
+                    <div class="evidence-section-heading">
+                        <span class="section-eyebrow">
+                            01 / PROFESSIONAL PROFILE
+                        </span>
+
+                        <h2>
+                            LinkedIn <span class="gradient-text">Profile.</span>
+                        </h2>
+
+                        <p>
+                            My professional profile highlighting my academic
+                            background, cybersecurity interests and career direction.
+                        </p>
+                    </div>
+
+                    <article class="evidence-card linkedin-evidence-card">
+
+                        <div class="evidence-card-top">
+
+                            <span class="evidence-icon">
+                                <i class="fa-brands fa-linkedin-in"
+                                   aria-hidden="true"></i>
+                            </span>
+
+                            <div>
+                                <span class="evidence-number">
+                                    PROFESSIONAL PROFILE
+                                </span>
+
+                                <h3>
+                                    Maiathirah Adibinti Ahmad Rashdan
+                                </h3>
+                            </div>
+
+                        </div>
+
+                        <p class="linkedin-description">
+                            My LinkedIn profile presents my academic background
+                            as a Computer Science undergraduate, together with
+                            my interests in cybersecurity, network security,
+                            information security and Governance, Risk and
+                            Compliance (GRC).
+                        </p>
+
+                        <div class="evidence-actions">
+
+                            <a
+                                class="btn btn-primary"
+                                href="https://www.linkedin.com/in/maiathirahadini"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <i class="fa-brands fa-linkedin-in"
+                                   aria-hidden="true"></i>
+                                View LinkedIn Profile
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+                </div>
+
+
+                <!-- 02: PERSONAL PROJECTS -->
+                <div class="evidence-subsection">
+
+                    <div class="evidence-section-heading">
+
+                        <span class="section-eyebrow">
+                            02 / PERSONAL PROJECTS
+                        </span>
+
+                        <h2>
+                            GitHub <span class="gradient-text">Projects.</span>
+                        </h2>
+
+                        <p>
+                            Personal projects with links to their source code
+                            and live demonstrations where available.
+                        </p>
+
+                    </div>
+
+                    <div class="evidence-grid">
+
+                        <!-- PROJECT 01 -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-key"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        PROJECT 01
+                                    </span>
+                                    <h3>Password Generator</h3>
+                                </div>
+                            </div>
+
+                            <p>
+                                A password generator project available through
+                                its source repository and live website.
+                            </p>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="https://github.com/athirahahmad/password-generator"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"
+                                       aria-hidden="true"></i>
+                                    GitHub Repository <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://athirahahmad.github.io/password-generator/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Live Demo <span>↗</span>
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <!-- PROJECT 02 -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-file-shield"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        PROJECT 02
+                                    </span>
+                                    <h3>File Integrity Checker</h3>
+                                </div>
+                            </div>
+
+                            <p>
+                                A cybersecurity project for checking file
+                                integrity, supported by a public code
+                                repository and hosted demonstration.
+                            </p>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="https://github.com/athirahahmad/file-integrity-checker"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"
+                                       aria-hidden="true"></i>
+                                    GitHub Repository <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://file-integrity-checker-ncmp9pen4nygpq6akq7dia.streamlit.app/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Live Demo <span>↗</span>
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <!-- PROJECT 03 -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-calendar-check"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        PROJECT 03
+                                    </span>
+                                    <h3>Campus Event Registration System</h3>
+                                </div>
+                            </div>
+
+                            <p>
+                                A web-based system developed to support
+                                campus event registration and management.
+                            </p>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="https://github.com/athirahahmad/campus-event-registration-system"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"
+                                       aria-hidden="true"></i>
+                                    GitHub Repository <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://campus-event-registration-system-d9gvdzdf67wvzgp5tmwvut.streamlit.app/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Live Demo <span>↗</span>
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <!-- PROJECT 04 -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-link-slash"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        PROJECT 04
+                                    </span>
+                                    <h3>Phishing URL Detector</h3>
+                                </div>
+                            </div>
+
+                            <p>
+                                A cybersecurity project designed to identify
+                                potentially suspicious or phishing-related URLs.
+                            </p>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="https://github.com/athirahahmad/phishing-url-detector"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"
+                                       aria-hidden="true"></i>
+                                    GitHub Repository <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://phishing-url-detector-mnh8gebximjbjwpyz3fspo.streamlit.app/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Live Demo <span>↗</span>
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <!-- PROJECT 05 -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-clipboard-list"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        PROJECT 05
+                                    </span>
+                                    <h3>Security Log Analyzer</h3>
+                                </div>
+                            </div>
+
+                            <p>
+                                A cybersecurity project for analysing security
+                                logs and identifying potentially suspicious
+                                activities.
+                            </p>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="https://github.com/athirahahmad/security-log-analyzer"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"
+                                       aria-hidden="true"></i>
+                                    GitHub Repository <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://security-log-analyzer-dmkv9wgw4kfbdoaqepeejf.streamlit.app/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Live Demo <span>↗</span>
+                                </a>
+
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+
+                <!-- 03: INDUSTRIAL TRAINING -->
+                <div class="evidence-subsection">
+
+                    <div class="evidence-section-heading">
+
+                        <span class="section-eyebrow">
+                            03 / INDUSTRIAL TRAINING
+                        </span>
+
+                        <h2>
+                            Practical <span class="gradient-text">Experience.</span>
+                        </h2>
+
+                        <p>
+                            Development work completed during my industrial
+                            training at Lieos Technology Sdn. Bhd.
+                        </p>
+
+                    </div>
+
+                    <article class="evidence-card evidence-feature">
+
+                        <div class="evidence-feature-copy">
+
+                            <div class="evidence-card-top">
+
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-headset"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        INDUSTRIAL TRAINING PROJECT
+                                    </span>
+
+                                    <h3>Helpdesk Management System</h3>
+                                </div>
+
+                            </div>
+
+                            <p>
+                                During my Diploma in Computer Science, I completed
+                                my industrial training at Lieos Technology Sdn. Bhd.,
+                                where I contributed to the development and enhancement
+                                of a web-based Helpdesk Management System. The project
+                                aimed to streamline customer enquiries and support
+                                request management.
+                            </p>
+
+                            <p>
+                                The system includes customer enquiry submission,
+                                administrative ticket management, record updates,
+                                and search and filtering functions.
+                            </p>
+
+                            <div class="evidence-tech">
+                                <span>PHP</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                                <span>Apache NetBeans</span>
+                            </div>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="assets/lieos-helpdesk-system-screenshots.pdf"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-file-pdf"
+                                       aria-hidden="true"></i>
+                                    View System Screenshots (PDF)
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                            <p class="evidence-note">
+                                Screenshots are provided as PDF evidence;
+                                a live demonstration is not available.
+                            </p>
+
+                        </div>
+
+                        <div class="evidence-mark" aria-hidden="true">
+                            HD
+                        </div>
+
+                    </article>
+                </div>
+
+
+                <!-- 04: DIPLOMA FINAL YEAR PROJECT -->
+                <div class="evidence-subsection">
+
+                    <div class="evidence-section-heading">
+
+                        <span class="section-eyebrow">
+                            04 / DIPLOMA FINAL YEAR PROJECT
+                        </span>
+
+                        <h2>
+                            Caffeine<span class="gradient-text">Corner.</span>
+                        </h2>
+
+                        <p>
+                            Coffee Shop Management System · Individually developed
+                        </p>
+
+                    </div>
+
+                    <article class="evidence-card evidence-feature">
+
+                        <div class="evidence-feature-copy">
+
+                            <div class="evidence-card-top">
+
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-mug-hot"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        ACADEMIC PROJECT
+                                    </span>
+
+                                    <h3>
+                                        CaffeineCorner – Coffee Shop Management System
+                                    </h3>
+                                </div>
+
+                            </div>
+
+                            <p>
+                                Developed individually as my Diploma Final Year
+                                Project (FYP). The web-based system includes customer
+                                features such as registration, food menu browsing,
+                                order tracking and profile management, alongside
+                                administrative features for managing users, food
+                                categories, food items and orders.
+                            </p>
+
+                            <div class="evidence-tech">
+                                <span>PHP</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                                <span>phpMyAdmin</span>
+                                <span>XAMPP</span>
+                                <span>Apache NetBeans</span>
+                            </div>
+
+                            <div class="evidence-actions">
+
+                                <a class="btn btn-primary"
+                                   href="assets/caffeine-corner-system-screenshots.pdf"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-file-pdf"
+                                       aria-hidden="true"></i>
+                                    View System Screenshots (PDF)
+                                    <span>↗</span>
+                                </a>
+
+                                <a class="btn btn-secondary"
+                                   href="https://youtu.be/jNM377Rqafw"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-brands fa-youtube"
+                                       aria-hidden="true"></i>
+                                    Watch Project Demonstration
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <div class="evidence-mark purple" aria-hidden="true">
+                            CC
+                        </div>
+
+                    </article>
+                </div>
+
+
+                <!-- 05: PROFESSIONAL LEARNING / CERTIFICATES -->
+                <div class="evidence-subsection">
+
+                    <div class="evidence-section-heading">
+
+                        <span class="section-eyebrow">
+                            05 / PROFESSIONAL LEARNING
+                        </span>
+
+                        <h2>
+                            Certificates &amp;
+                            <span class="gradient-text">Courses.</span>
+                        </h2>
+
+                        <p>
+                            Completed online learning certificates from Coursera.
+                        </p>
+
+                    </div>
+
+                    <div class="certificate-grid">
+
+                        <!-- GOOGLE PROMPTING ESSENTIALS -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-certificate"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        COURSERA CERTIFICATE
+                                    </span>
+
+                                    <h3>Google Prompting Essentials</h3>
+                                </div>
+
+                            </div>
+
+                            <p>Certificate of completion.</p>
+
+                            <a class="certificate-link"
+                               href="https://www.coursera.org/account/accomplishments/specialization/certificate/LEUL28HIR35D"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Certificate <span>↗</span>
+                            </a>
+
+                        </article>
+
+
+                        <!-- GOOGLE AI ESSENTIALS -->
+                        <article class="evidence-card">
+
+                            <div class="evidence-card-top">
+
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-award"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        COURSERA CERTIFICATE
+                                    </span>
+
+                                    <h3>Google AI Essentials</h3>
+                                </div>
+
+                            </div>
+
+                            <p>Certificate of completion.</p>
+
+                            <a class="certificate-link"
+                               href="https://www.coursera.org/account/accomplishments/specialization/BCI5TJQOB4GN"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Certificate <span>↗</span>
+                            </a>
+
+                        </article>
+
+                    </div>
+                </div>
+
+
+                <!-- 06: GRC JOB ADVERTISEMENTS -->
+                <div class="evidence-subsection">
+
+                    <div class="evidence-section-heading">
+                        <span class="section-eyebrow">
+                            06 / CAREER RESEARCH
+                        </span>
+
+                        <h2>
+                            GRC-Related Job
+                            <span class="gradient-text">Advertisements.</span>
+                        </h2>
+
+                        <p>
+                            Selected job advertisements from established organisations,
+                            showing career opportunities and employer expectations in
+                            cybersecurity, technology risk, audit and compliance.
+                        </p>
+                    </div>
+
+                    <div class="job-ad-grid">
+
+                        <!-- ADVERTISEMENT 01: KPMG -->
+                        <article class="evidence-card job-ad-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-scale-balanced"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        JOB ADVERTISEMENT 01
+                                    </span>
+                                    <h3>KPMG Malaysia</h3>
+                                </div>
+                            </div>
+
+                            <p class="job-ad-role">
+                                Cybersecurity Governance, Risk &amp; Compliance
+                            </p>
+
+                            <div class="job-ad-screenshots">
+                                <figure>
+                                    <img src="assets/1.png"
+                                         alt="KPMG Malaysia Cybersecurity Governance, Risk and Compliance job advertisement">
+                                    <figcaption>
+                                        KPMG Malaysia — job description and requirements
+                                    </figcaption>
+                                </figure>
+                            </div>
+
+                            <p>
+                                This opportunity focuses on helping organisations
+                                strengthen cybersecurity governance, manage technology
+                                risks and improve regulatory compliance.
+                            </p>
+
+                            <div class="evidence-actions">
+                                <a class="btn btn-primary"
+                                   href="https://my.linkedin.com/jobs/view/kpmg-in-malaysia-advisory-trc-all-hires-cybersecurity-governance-risk-compliance-at-kpmg-malaysia-4491825007"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"
+                                       aria-hidden="true"></i>
+                                    View Original Advertisement <span>↗</span>
+                                </a>
+                            </div>
+
+                        </article>
+
+
+                        <!-- ADVERTISEMENT 02: DELOITTE -->
+                        <article class="evidence-card job-ad-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-clipboard-check"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        JOB ADVERTISEMENT 02
+                                    </span>
+                                    <h3>Deloitte Malaysia</h3>
+                                </div>
+                            </div>
+
+                            <p class="job-ad-role">
+                                IT Audit Consultant / Senior Consultant
+                            </p>
+
+                            <div class="job-ad-screenshots">
+                                <figure>
+                                    <img src="assets/2.png"
+                                         alt="Deloitte IT Audit Consultant job overview and responsibilities">
+                                    <figcaption>
+                                        Deloitte — job overview and responsibilities
+                                    </figcaption>
+                                </figure>
+
+                                <figure>
+                                    <img src="assets/3.png"
+                                         alt="Deloitte IT Audit Consultant requirements and qualifications">
+                                    <figcaption>
+                                        Deloitte — role expectations and requirements
+                                    </figcaption>
+                                </figure>
+                            </div>
+
+                            <p>
+                                This position involves IT auditing, regulatory
+                                compliance assessments, technology risk assessments
+                                and evaluating internal controls.
+                            </p>
+
+                            <div class="evidence-actions">
+                                <a class="btn btn-primary"
+                                   href="https://jobs.sea.deloitte.com/job/Kuala-Lumpur-A%26A-MY-IT-Audit-Consultant-Senior-Consultant/1368218466/careers.deloitte.com"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"
+                                       aria-hidden="true"></i>
+                                    View Original Advertisement <span>↗</span>
+                                </a>
+                            </div>
+
+                        </article>
+
+
+                        <!-- ADVERTISEMENT 03: EY TECHNOLOGY CONSULTING -->
+                        <article class="evidence-card job-ad-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-shield-halved"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        JOB ADVERTISEMENT 03
+                                    </span>
+                                    <h3>EY Malaysia</h3>
+                                </div>
+                            </div>
+
+                            <p class="job-ad-role">
+                                Technology Consulting (Cybersecurity), Associate
+                            </p>
+
+                            <div class="job-ad-screenshots">
+                                <figure>
+                                    <img src="assets/4.png"
+                                         alt="EY Technology Consulting Cybersecurity Associate job advertisement">
+                                    <figcaption>
+                                        EY — cybersecurity associate responsibilities and role information
+                                    </figcaption>
+                                </figure>
+                            </div>
+
+                            <p>
+                                The role involves cybersecurity risk and control
+                                assessments, corporate cybersecurity management,
+                                and governance, risk and compliance activities.
+                            </p>
+
+                            <div class="evidence-actions">
+                                <a class="btn btn-primary"
+                                   href="https://eyglobal.recsolu.com/jobs/C5tSuwR0pJOqmv6ZSSE4cQ?job_board_id=c1riT--B2O-KySgYWsZO1Q"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"
+                                       aria-hidden="true"></i>
+                                    View Original Advertisement <span>↗</span>
+                                </a>
+                            </div>
+
+                        </article>
+
+
+                        <!-- ADVERTISEMENT 04: EY TECHNOLOGY ASSURANCE -->
+                        <article class="evidence-card job-ad-card">
+
+                            <div class="evidence-card-top">
+                                <span class="evidence-icon">
+                                    <i class="fa-solid fa-magnifying-glass-chart"
+                                       aria-hidden="true"></i>
+                                </span>
+
+                                <div>
+                                    <span class="evidence-number">
+                                        JOB ADVERTISEMENT 04
+                                    </span>
+                                    <h3>EY Malaysia</h3>
+                                </div>
+                            </div>
+
+                            <p class="job-ad-role">
+                                Assurance – Technology Risk (IT Audit),
+                                Experienced Associate / Senior Associate
+                            </p>
+
+                            <div class="job-ad-screenshots">
+                                <figure>
+                                    <img src="assets/5.png"
+                                         alt="EY Assurance Technology Risk IT Audit job overview">
+                                    <figcaption>
+                                        EY — job overview and description
+                                    </figcaption>
+                                </figure>
+
+                                <figure>
+                                    <img src="assets/6.png"
+                                         alt="EY Assurance Technology Risk IT Audit key responsibilities">
+                                    <figcaption>
+                                        EY — key responsibilities
+                                    </figcaption>
+                                </figure>
+
+                                <figure>
+                                    <img src="assets/7.png"
+                                         alt="EY Assurance Technology Risk IT Audit qualifications and preferred certifications">
+                                    <figcaption>
+                                        EY — qualifications and preferred professional certifications
+                                    </figcaption>
+                                </figure>
+                            </div>
+
+                            <p>
+                                This position focuses on technology assurance,
+                                IT-related business risk assessment, internal
+                                controls and audit activities. The advertisement
+                                also identifies professional certifications such
+                                as CISA, CISSP and CISM as desirable.
+                            </p>
+
+                            <div class="evidence-actions">
+                                <a class="btn btn-primary"
+                                   href="https://careers.ey.com/ey/job/Kuala-Lumpur-IT-Audit-Technology-Assurance-%28Experienced-AssociateSenior%29-Fede-50490/1112704101/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"
+                                       aria-hidden="true"></i>
+                                    View Original Advertisement <span>↗</span>
+                                </a>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="portfolio-brand">
+                Maiathirah's Portfolio
+            </a>
+
+            <p>
+                Computer Network Security Student
+                <br>
+                Universiti Sultan Zainal Abidin (UniSZA)
+            </p>
+
+            <span class="footer-copy">
+                &copy; <span data-current-year></span>
+                Maiathirah Adini. All Rights Reserved.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
